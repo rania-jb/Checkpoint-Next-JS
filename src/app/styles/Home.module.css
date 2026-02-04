@@ -1,0 +1,67 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f0e5ff, #d4b3ff);
+  border-radius: 15px;
+  flex-wrap: wrap;
+}
+
+.text h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #4b0082;
+}
+
+.text p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #6a0dad;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cta {
+  padding: 12px 25px;
+  background: #7f00ff;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background: #e100ff;
+  transform: translateY(-2px);
+}
+
+.ctaOutline {
+  padding: 12px 25px;
+  border: 2px solid #7f00ff;
+  border-radius: 8px;
+  color: #7f00ff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.ctaOutline:hover {
+  background: #7f00ff;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.image {
+  border-radius: 50%;
+  overflow: hidden;
+   
+}
+
+.profile {
+  border-radius: 50%;
+}
